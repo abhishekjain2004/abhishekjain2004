@@ -6,8 +6,8 @@
 
 🎓 **PG Program in Data Science & Analytics with Gen AI** @ Imarticus Learning, Delhi-NCR  
 🏛️ B.A. (Hons.) Economics · Ramanujan College, University of Delhi  
-📍 Meerut, Uttar Pradesh · 📧 abhishek2004.jain@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE) <!-- Replace with your actual LinkedIn URL -->
+📍  Delhi-NCR  · 📧 abhishek2004.jain@gmail.com  
+🔗 www.linkedin.com/in/abhishek-jain-297014277
 
 ---
 
@@ -86,7 +86,7 @@ I'm passionate about transforming raw data into clear, actionable insights. I wo
 
 💼 Open to **Data Analyst / Business Analyst / BI Analyst** opportunities  
 📧 abhishek2004.jain@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+🔗 www.linkedin.com/in/abhishek-jain-297014277
 
 ---
 
