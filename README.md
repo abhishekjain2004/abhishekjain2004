@@ -39,7 +39,7 @@ I'm passionate about transforming raw data into clear, actionable insights. I wo
 
 ## 📊 Featured Projects
 
-### 📈 [E-Commerce KPIs & Sales Dashboard](https://github.com/abhishekjain2004/REPO-NAME-HERE)
+### 📈 [E-Commerce KPIs & Sales Dashboard] https://github.com/abhishekjain2004/ecommerce-kpi-dashboard
 > **Tools:** Advanced Excel
 - Analysed transactional e-commerce data covering orders, delivery timelines, discount codes, and revenue across cities
 - Built KPI dashboards tracking revenue, late vs. on-time delivery rates, and coupon effectiveness
@@ -47,14 +47,14 @@ I'm passionate about transforming raw data into clear, actionable insights. I wo
 
 ---
 
-### 🔍 [Customer Funnel & Subscription Analysis](https://github.com/abhishekjain2004/REPO-NAME-HERE)
+### 🔍 [Customer Funnel & Subscription Analysis] https://github.com/abhishekjain2004/customer-funnel-analysis
 > **Tools:** Python · Pandas · Seaborn · Plotly
 - Performed EDA across 5 datasets (customer activity, demographics, subscriptions, orders) to uncover behaviour patterns
 - Built a full conversion funnel with stage-wise drop-off rates, avg. transition days, and city-wise breakdowns using Plotly
 
 ---
 
-### 📱 [Mobile Sales Performance Dashboard](https://github.com/abhishekjain2004/REPO-NAME-HERE)
+### 📱 [Mobile Sales Performance Dashboard] https://github.com/abhishekjain2004/mobile-sales-dashboard
 > **Tools:** Power BI · DAX
 - Designed an interactive Power BI dashboard tracking mobile sales by brand, region, and period using DAX measures and dynamic slicers
 - Identified top-performing brands and seasonal trends to support inventory and marketing decisions
