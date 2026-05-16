@@ -61,7 +61,7 @@ I'm passionate about transforming raw data into clear, actionable insights. I wo
 
 ---
 
-### 🛒 [Retail Sales Insights Dashboard](https://github.com/abhishekjain2004/REPO-NAME-HERE)
+### 🛒 [Retail Sales Insights Dashboard] https://github.com/abhishekjain2004/retail-sales-dashboard
 > **Tools:** Power BI · Power Query · DAX
 - Built a retail dashboard with KPIs including profit margin, growth rate, and average order value
 - Enabled drill-through analysis by product category, region, and segment to surface underperforming areas
