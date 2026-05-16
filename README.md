@@ -6,7 +6,7 @@
 
 🎓 **PG Program in Data Science & Analytics with Gen AI** @ Imarticus Learning, Delhi-NCR *(Mar 2026 – Present)*
 🏛️ **B.A. (Hons.) Economics** · Ramanujan College, University of Delhi *(2022–2025)*
-📍 Meerut, Uttar Pradesh · 📧 abhishek2004.jain@gmail.com
+📍Delhi-NCR · 📧 abhishek2004.jain@gmail.com
 🔗 [LinkedIn]www.linkedin.com/in/abhishek-jain-297014277
 
 ---
